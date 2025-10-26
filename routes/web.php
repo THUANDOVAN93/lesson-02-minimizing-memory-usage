@@ -11,3 +11,6 @@ use App\Http\Controllers\PostsController;
 Route::get('/', [PostsController::class, 'index']);
 
 Route::get('/users', [UsersController::class, 'index']);
+
+Route::get('/features', [\App\Http\Controllers\FeaturesController::class, 'index']);
+
